@@ -89,6 +89,29 @@ a:active {
 
 /* ---------- PART 5: Box model reset ---------- */
 
+/* Part 5: Apply border-box sizing to every element and its pseudo-elements. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Limit the width of the main sections, centre them and add internal spacing. */
+main > section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+/* Style café cards with a white background, padding, border, rounded corners and a soft shadow. */
+.card {
+  background-color: white;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
 
 /* ---------- PART 4: Typography & colour (body, headings, links) ---------- */
 
