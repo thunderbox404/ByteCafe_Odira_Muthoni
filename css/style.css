@@ -120,7 +120,78 @@ main > section {
 
 
 /* ---------- PART 6 & 7: Navigation list ---------- */
+/* reset th navigation list */
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
 
+
+/* changing numbering to uppercas roman  */
+.event-list {
+  list-style-type: upper-roman;
+}
+.event-list li::marker {
+  color: brown; 
+  font-weight: bold;
+}
+
+
+/* places square list inside the list item box */
+.feature-list {
+  list-style-type: square;
+  list-style-position: inside;
+}
+.feature-list li + li {
+  border-top: 1px dashed #ccc;
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+
+/*  1Full width and collapsed borders */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* 2 Comfortable padding and left alignment */
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+/*3 Dark brown header row with white text */
+thead tr {
+  background-color: #3e2723;
+  color: #ffffff;
+}
+
+/* 4Zebra-striping body rows + hover effect */
+tbody tr:nth-child(even) {
+  background-color: #f5f0eb;
+}
+tbody tr:hover {
+  background-color: #e6dcd2;
+}
+
+/*5 First column bold, price column (:last-child) right-aligned */
+th:first-child,
+td:first-child {
+  font-weight: bold;
+}
+th:last-child,
+td:last-child {
+  text-align: right;
+}
+
+/* 6 Move caption below the table and italicize */
+caption {
+  caption-side: bottom;
+  font-style: italic;
+  margin-top: 8px;
+}
 
 /* ---------- Hero & buttons ---------- */
 
