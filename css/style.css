@@ -118,6 +118,84 @@ main > section {
 
 /* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
 
+/* Arrange the logo and navigation horizontally in the header. */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background-color: var(--brown);
+}
+
+/* Align the logo image and text horizontally with a small gap. */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: white;
+}
+
+/* Make the header navigation links white. */
+.site-header a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Arrange navigation links in a horizontal row. */
+.nav-list {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+/* Give navigation links padding, rounded corners and a gold hover background. */
+.nav-list a {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+}
+
+/* Change the navigation link background when hovered. */
+.nav-list a:hover {
+  background-color: var(--gold);
+  color: var(--brown-dark);
+}
+
+/* Centre the hero content and give it a gradient background. */
+.hero {
+  text-align: center;
+  padding: 5rem 1.5rem;
+  background: linear-gradient(135deg, var(--brown-dark), var(--brown));
+  color: white;
+}
+
+/* Display buttons neatly with padding and rounded corners. */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+
+/* Give the primary button a gold background and dark text. */
+.btn-primary {
+  background-color: var(--gold);
+  color: var(--brown-dark);
+}
+
+/* Arrange the contents of each card vertically. */
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Push each card's price to the bottom. */
+.card .price {
+  margin-top: auto;
+}
+
 
 /* ---------- PART 6 & 7: Navigation list ---------- */
 
