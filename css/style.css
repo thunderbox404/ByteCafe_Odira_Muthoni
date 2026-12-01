@@ -397,3 +397,35 @@ caption {
     display: none;
   }
 }
+
+
+/* Bonus */
+/* transitions */
+nav a,
+button,
+input[type="submit"],
+.btn {
+  transition: background-color 0.2s;
+}
+
+
+/* print stylesheet */
+@media print {
+  header,
+  .hero,
+  form,
+  .booking-form {
+    display: none;
+  }
+
+  body,
+  main,
+  section,
+  table,
+  th,
+  td {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
+
