@@ -1,7 +1,7 @@
 /* =====================================================================
    The Byte Café – Team stylesheet
    Team members (Driver / Navigator):
-     1. ______________________   2. ______________________
+     1. _______Douglas Odira_______________   2. _______Nancy Muthoni_
    Write your CSS in the sections below. Keep the comments!
    Add a short comment above every rule explaining WHY you wrote it.
    ===================================================================== */
@@ -10,7 +10,9 @@
 :root {
   /* e.g. --brown: #6b3e26; */
 }
-
+body {
+  background: yellow;
+}
 /* ---------- PART 5: Box model reset ---------- */
 
 
