@@ -9,14 +9,13 @@
 /* ---------- PART 4: Custom properties (colours, radius) ---------- */
 :root {
   /* e.g. --brown: #6b3e26; */
-  
+
   --brown: #6b3e26;
   --brown-dark: #3b2115;
   --cream: rgb(253 246 236);
   --gold: hsl(42 86% 63%);
   --text: #1c2430;
   --radius: 10px;
-
 }
 
 /* Remove the default body margin and set the main font, spacing, text colour and background. */
@@ -28,7 +27,6 @@ body {
   color: var(--text);
   background-color: var(--cream);
 }
-
 
 /* Give all main headings a serif font and the café's brown colour. */
 h1,
@@ -86,7 +84,6 @@ a:active {
   color: var(--brown);
 }
 
-
 /* ---------- PART 5: Box model reset ---------- */
 
 /* Part 5: Apply border-box sizing to every element and its pseudo-elements. */
@@ -112,9 +109,7 @@ main > section {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-
 /* ---------- PART 4: Typography & colour (body, headings, links) ---------- */
-
 
 /* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
 
@@ -196,7 +191,6 @@ main > section {
   margin-top: auto;
 }
 
-
 /* ---------- PART 6 & 7: Navigation list ---------- */
 /* reset th navigation list */
 .nav-list {
@@ -205,16 +199,14 @@ main > section {
   padding: 0;
 }
 
-
 /* changing numbering to uppercas roman  */
 .event-list {
   list-style-type: upper-roman;
 }
 .event-list li::marker {
-  color: brown; 
+  color: brown;
   font-weight: bold;
 }
-
 
 /* places square list inside the list item box */
 .feature-list {
@@ -227,7 +219,6 @@ main > section {
   margin-top: 0.5rem;
 }
 
-
 /*  1Full width and collapsed borders */
 table {
   width: 100%;
@@ -235,7 +226,8 @@ table {
 }
 
 /* 2 Comfortable padding and left alignment */
-th, td {
+th,
+td {
   padding: 12px;
   text-align: left;
 }
@@ -273,9 +265,7 @@ caption {
 
 /* ---------- Hero & buttons ---------- */
 
-
 /* ---------- Main sections ---------- */
-
 
 /* ---------- PART 8: Cards (grid) ---------- */
 /* 1. Responsive card grid */
@@ -360,18 +350,50 @@ caption {
   transform: rotate(8deg);
 }
 
-
 /* ---------- PART 6: Menu table ---------- */
-
 
 /* ---------- PART 6: Lists ---------- */
 
-
 /* ---------- PART 8: Booking form (grid) ---------- */
-
 
 /* ---------- Footer ---------- */
 
-
 /* ---------- PART 10: Responsive design ---------- */
 /* @media (max-width: 640px) { ... } */
+@media (max-width: 640px) {
+  header {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+  }
+
+  .hero {
+    padding: 2rem 1rem;
+  }
+
+  form,
+  .booking-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  form label,
+  .booking-form label {
+    text-align: left;
+  }
+
+  th:nth-child(2),
+  td:nth-child(2) {
+    display: none;
+  }
+}
