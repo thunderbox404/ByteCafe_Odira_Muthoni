@@ -2,14 +2,22 @@
    Part 2 – Selector Gym
    Test ONE challenge at a time: keep the challenge you are working
    on active and comment the others out with  /* ... */
-   Record each selector and the elements it matched in the worksheet.
+  /* Record each selector and the elements it matched in the worksheet.
    ========================================================= */
 
 /* S1  All paragraphs (type selector) */
 /* ??? { background-color: yellow; } */
 
-/* S2  Only elements with class "intro" (class selector) */
 
+p {
+    background-color: yellow;
+}
+
+
+/* S2  Only elements with class "intro" (class selector) */
+.intro {
+    background-color: yellow;
+}
 /* S3  Only the element that has BOTH classes intro and highlight */
 
 /* S4  Only paragraph P6 (id selector) */
