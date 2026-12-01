@@ -9,10 +9,84 @@
 /* ---------- PART 4: Custom properties (colours, radius) ---------- */
 :root {
   /* e.g. --brown: #6b3e26; */
+  
+  --brown: #6b3e26;
+  --brown-dark: #3b2115;
+  --cream: rgb(253 246 236);
+  --gold: hsl(42 86% 63%);
+  --text: #1c2430;
+  --radius: 10px;
+
 }
+
+/* Remove the default body margin and set the main font, spacing, text colour and background. */
 body {
-  background: yellow;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--cream);
 }
+
+
+/* Give all main headings a serif font and the café's brown colour. */
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--brown);
+}
+
+/* Make second-level headings larger and centre their text. */
+h2 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Add a decorative gold underline below every h2 heading. */
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: var(--gold);
+  margin: 0.5rem auto 0;
+}
+
+/* Prevent images from overflowing their containers. */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Style links that have not been visited. */
+a:link {
+  color: var(--brown);
+}
+
+/* Style links that have already been visited. */
+a:visited {
+  color: var(--brown-dark);
+}
+
+/* Change the link colour when the mouse hovers over it. */
+a:hover {
+  color: var(--brown-dark);
+}
+
+/* Make keyboard-focused links clearly visible. */
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Change the link colour while it is being clicked. */
+a:active {
+  color: var(--brown);
+}
+
+
 /* ---------- PART 5: Box model reset ---------- */
 
 
