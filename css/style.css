@@ -278,7 +278,59 @@ caption {
 
 
 /* ---------- PART 8: Cards (grid) ---------- */
+/* 1. Responsive card grid */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
 
+/* 2. Centered two-column booking form */
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0.75rem 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 3. Labels in column 1 (right-aligned); inputs, textarea, button in column 2 */
+.booking-form label {
+  grid-column: 1 / 2;
+  text-align: right;
+  align-self: center;
+}
+
+.booking-form input,
+.booking-form textarea,
+.booking-form button {
+  grid-column: 2 / 3;
+}
+
+/* 4. Input styling, :focus outline, and email attribute selector */
+.booking-form input,
+.booking-form textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: inherit;
+  box-sizing: border-box;
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus {
+  outline: 2px solid #d4af37;
+  outline-offset: 1px;
+}
+
+.booking-form input[type="email"] {
+  background-color: #faf6eb;
+}
 
 /* ---------- PART 5 & 9: Card box model + badge ---------- */
 
